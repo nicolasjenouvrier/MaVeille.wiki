@@ -1,1 +1,1 @@
-# [Daily|Test]
+# [Daily](Test)
